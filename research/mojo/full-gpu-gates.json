@@ -1,0 +1,731 @@
+{
+  "status": "passed",
+  "startup_seconds": 258.1863478,
+  "results": [
+    {
+      "index": 0,
+      "prompt_tokens": 19,
+      "generated_ids": [
+        868,
+        13,
+        100265,
+        198,
+        100257,
+        198,
+        100257,
+        198,
+        14023,
+        771,
+        397,
+        1687,
+        1205,
+        4320,
+        27851,
+        13,
+        14998,
+        26069,
+        13,
+        13321,
+        1193,
+        627,
+        524,
+        27963,
+        397,
+        868,
+        100265,
+        198,
+        100257,
+        198,
+        100257,
+        198
+      ],
+      "hf_ids": [
+        868,
+        13,
+        100265,
+        198,
+        100257,
+        198,
+        100257,
+        198,
+        14023,
+        771,
+        397,
+        1687,
+        1205,
+        4320,
+        27851,
+        13,
+        14998,
+        26069,
+        13,
+        13321,
+        1193,
+        627,
+        524,
+        27963,
+        397,
+        868,
+        100265,
+        198,
+        100257,
+        198,
+        100257,
+        198
+      ],
+      "greedy_match": true,
+      "logit_cosine": 0.9999967217445374,
+      "max_abs": 0.25,
+      "argmax_match": true,
+      "layers": [
+        {
+          "layer": 0,
+          "cosine": 0.9998840093612671,
+          "max_abs": 0.046875
+        },
+        {
+          "layer": 3,
+          "cosine": 0.9998863935470581,
+          "max_abs": 0.0008544921875
+        },
+        {
+          "layer": 4,
+          "cosine": 0.9999322295188904,
+          "max_abs": 0.00054931640625
+        },
+        {
+          "layer": 39,
+          "cosine": 0.9999679327011108,
+          "max_abs": 0.0078125
+        },
+        {
+          "layer": 79,
+          "cosine": 0.9998889565467834,
+          "max_abs": 0.125
+        }
+      ],
+      "response": {
+        "id": "d0e10e39106647ec8971782fa9019166",
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": {
+              "text_offset": null,
+              "token_logprobs": [],
+              "tokens": null,
+              "top_logprobs": []
+            },
+            "text": "15.\n\n\n<think>\nWe need answer briefly. Need comply. Final only.\n</think>\n15\n\n\n"
+          }
+        ],
+        "created": 1794624784,
+        "model": "ripple",
+        "object": "text_completion",
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 33,
+          "prompt_tokens": 19,
+          "total_tokens": 52,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      }
+    },
+    {
+      "index": 1,
+      "prompt_tokens": 19,
+      "generated_ids": [
+        74694,
+        12958,
+        198,
+        1058,
+        21140,
+        512,
+        262,
+        711,
+        1328,
+        2381,
+        3889,
+        726,
+        11,
+        1062,
+        28,
+        15,
+        11,
+        1828,
+        5980,
+        997,
+        286,
+        659,
+        11072,
+        284,
+        1062,
+        198,
+        286,
+        659,
+        4630,
+        284,
+        1828,
+        271
+      ],
+      "hf_ids": [
+        74694,
+        12958,
+        198,
+        1058,
+        21140,
+        512,
+        262,
+        711,
+        1328,
+        2381,
+        3889,
+        726,
+        11,
+        1062,
+        28,
+        15,
+        11,
+        1828,
+        5980,
+        997,
+        286,
+        659,
+        11072,
+        284,
+        1062,
+        198,
+        286,
+        659,
+        4630,
+        284,
+        1828,
+        271
+      ],
+      "greedy_match": true,
+      "logit_cosine": 0.999997079372406,
+      "max_abs": 0.21875,
+      "argmax_match": true,
+      "layers": [
+        {
+          "layer": 0,
+          "cosine": 0.9999046921730042,
+          "max_abs": 0.03125
+        },
+        {
+          "layer": 3,
+          "cosine": 0.9998795390129089,
+          "max_abs": 0.0009765625
+        },
+        {
+          "layer": 4,
+          "cosine": 0.9999315738677979,
+          "max_abs": 0.0003662109375
+        },
+        {
+          "layer": 39,
+          "cosine": 0.9999459385871887,
+          "max_abs": 0.0078125
+        },
+        {
+          "layer": 79,
+          "cosine": 0.9998926520347595,
+          "max_abs": 0.125
+        }
+      ],
+      "response": {
+        "id": "35917eeb0a304a8281f4d2e4d134eabe",
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": {
+              "text_offset": null,
+              "token_logprobs": [],
+              "tokens": null,
+              "top_logprobs": []
+            },
+            "text": "```python\nclass ListNode:\n    def __init__(self, val=0, next=None):\n        self.val = val\n        self.next = next\n\ndef"
+          }
+        ],
+        "created": 1794624787,
+        "model": "ripple",
+        "object": "text_completion",
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 33,
+          "prompt_tokens": 19,
+          "total_tokens": 52,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      }
+    },
+    {
+      "index": 2,
+      "prompt_tokens": 1023,
+      "generated_ids": [
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579
+      ],
+      "hf_ids": [
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579
+      ],
+      "greedy_match": true,
+      "logit_cosine": 0.9999954104423523,
+      "max_abs": 0.625,
+      "argmax_match": true,
+      "layers": [
+        {
+          "layer": 0,
+          "cosine": 0.9999158382415771,
+          "max_abs": 0.0625
+        },
+        {
+          "layer": 3,
+          "cosine": 0.9998407363891602,
+          "max_abs": 0.001220703125
+        },
+        {
+          "layer": 4,
+          "cosine": 0.9999081492424011,
+          "max_abs": 0.000762939453125
+        },
+        {
+          "layer": 39,
+          "cosine": 0.9865460991859436,
+          "max_abs": 0.1875,
+          "fp32_calibration": {
+            "layer": 39,
+            "max_hf_bf16_cosine": 0.9865456508393617,
+            "hf_bf16_fp32_cosine": 0.9884911237474723,
+            "max_bf16_fp32_cosine": 0.9987618625435901,
+            "hf_fp32_l2_error": 1.1394081115722656,
+            "max_fp32_l2_error": 0.37357327342033386,
+            "fp32_l2_norm": 7.377992153167725
+          },
+          "accepted_via_fp32": true
+        },
+        {
+          "layer": 79,
+          "cosine": 0.9990512132644653,
+          "max_abs": 0.375
+        }
+      ],
+      "response": {
+        "id": "b59077d3bf47412fb800232558bf8b7e",
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": {
+              "text_offset": null,
+              "token_logprobs": [],
+              "tokens": null,
+              "top_logprobs": []
+            },
+            "text": " wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple"
+          }
+        ],
+        "created": 1794624791,
+        "model": "ripple",
+        "object": "text_completion",
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 33,
+          "prompt_tokens": 1023,
+          "total_tokens": 1056,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      }
+    },
+    {
+      "index": 3,
+      "prompt_tokens": 1025,
+      "generated_ids": [
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374
+      ],
+      "hf_ids": [
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374
+      ],
+      "greedy_match": true,
+      "logit_cosine": 1.0000004768371582,
+      "max_abs": 0.375,
+      "argmax_match": true,
+      "layers": [
+        {
+          "layer": 0,
+          "cosine": 0.9998951554298401,
+          "max_abs": 0.0625
+        },
+        {
+          "layer": 3,
+          "cosine": 0.9998237490653992,
+          "max_abs": 0.001953125
+        },
+        {
+          "layer": 4,
+          "cosine": 0.9998772740364075,
+          "max_abs": 0.0008544921875
+        },
+        {
+          "layer": 39,
+          "cosine": 0.9998964667320251,
+          "max_abs": 0.0234375
+        },
+        {
+          "layer": 79,
+          "cosine": 0.9997584223747253,
+          "max_abs": 0.203125
+        }
+      ],
+      "response": {
+        "id": "46c5df228ef847afb363328e8d7c885f",
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": {
+              "text_offset": null,
+              "token_logprobs": [],
+              "tokens": null,
+              "top_logprobs": []
+            },
+            "text": ". A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on"
+          }
+        ],
+        "created": 1794624796,
+        "model": "ripple",
+        "object": "text_completion",
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 33,
+          "prompt_tokens": 1025,
+          "total_tokens": 1058,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      }
+    },
+    {
+      "index": 4,
+      "prompt_tokens": 1152,
+      "generated_ids": [
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389
+      ],
+      "hf_ids": [
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389,
+        279,
+        23162,
+        2007,
+        13,
+        362,
+        2579,
+        24149,
+        374,
+        389
+      ],
+      "greedy_match": true,
+      "logit_cosine": 1.0000003576278687,
+      "max_abs": 0.375,
+      "argmax_match": true,
+      "layers": [
+        {
+          "layer": 0,
+          "cosine": 0.9999074935913086,
+          "max_abs": 0.0625
+        },
+        {
+          "layer": 3,
+          "cosine": 0.9998771548271179,
+          "max_abs": 0.0010986328125
+        },
+        {
+          "layer": 4,
+          "cosine": 0.9999369978904724,
+          "max_abs": 0.00048828125
+        },
+        {
+          "layer": 39,
+          "cosine": 0.9998918771743774,
+          "max_abs": 0.015625
+        },
+        {
+          "layer": 79,
+          "cosine": 0.9997093081474304,
+          "max_abs": 0.1875
+        }
+      ],
+      "response": {
+        "id": "0db7e3aae33f49ab82831e0bb8616d35",
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": {
+              "text_offset": null,
+              "token_logprobs": [],
+              "tokens": null,
+              "top_logprobs": []
+            },
+            "text": " A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the"
+          }
+        ],
+        "created": 1794624801,
+        "model": "ripple",
+        "object": "text_completion",
+        "system_fingerprint": null,
+        "usage": {
+          "completion_tokens": 33,
+          "prompt_tokens": 1152,
+          "total_tokens": 1185,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      }
+    }
+  ],
+  "acceptance": "All 160 greedy tokens match; final logits cosine >0.99; selected layers cosine >0.99 except the documented BF16 outlier, where MAX is closer to FP32 than HF BF16 and MAX/FP32 cosine >0.99.",
+  "calibration_context": {
+    "model_path": "/models/ricursiveAI/Ripple-65B-Preview/b172323ffd63e62de9ce1ba3830dfffe493c7671",
+    "prompts_sha256": "6e629213845f4a80370bb303914b9d90311a5197512e15a0484cea7893125592"
+  }
+}

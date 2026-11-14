@@ -1,0 +1,68 @@
+# HF inspection: `ricursiveAI/Ripple-65B-Preview`
+
+- **Config source:** [`config.json`](https://huggingface.co/ricursiveAI/Ripple-65B-Preview/raw/main/config.json)
+- **Architecture class:** `RicursiveForCausalLM` (`architectures[0]`)
+- **model_type:** `ricursive`
+
+## Guard: Native in MAX?
+
+`RicursiveForCausalLM` is **not** in the MAX registry. Continue with Phase 1.
+
+```bash
+pixi run python scripts/list_native_archs.py --match RicursiveForCausalLM  # exit 1
+```
+
+## config.json → MAX API
+
+| Key | Value | MAX API |
+|-----|-------|---------|
+| `architectures` | ["RicursiveForCausalLM"] | `SupportedArchitecture.name` ← `architectures[0]` in `arch.py` |
+| `auto_map` | {"AutoConfig": "configuration_ricursive.RicursiveConfig", "AutoModel": "modeling_ricursive.Ricurs... | `pipeline_config.model.huggingface_config.auto_map`; **not in `Olmo3Config`'s sources**: check HF's modeling code, and handle it in `from_donor()` if the forward pass reads it |
+| `bos_token_id` | 100257 | `pipeline_config.model.huggingface_config.bos_token_id`; not used by the inference forward pass |
+| `embed_scale` | 71.55417527999327 | `pipeline_config.model.huggingface_config.embed_scale`; **not in `Olmo3Config`'s sources**: check HF's modeling code, and handle it in `from_donor()` if the forward pass reads it |
+| `eos_token_id` | [100265, 100257] | `pipeline_config.model.huggingface_config.eos_token_id`; not used by the inference forward pass |
+| `ffn_clamp_threshold` | 20.0 | `pipeline_config.model.huggingface_config.ffn_clamp_threshold`; **not in `Olmo3Config`'s sources**: check HF's modeling code, and handle it in `from_donor()` if the forward pass reads it |
+| `gate_full_precision` | true | `pipeline_config.model.huggingface_config.gate_full_precision`; **not in `Olmo3Config`'s sources**: check HF's modeling code, and handle it in `from_donor()` if the forward pass reads it |
+| `head_dim` | 128 | `pipeline_config.model.huggingface_config.head_dim`; mentioned in `Olmo3Config`'s sources |
+| `hidden_act` | "silu" | `pipeline_config.model.huggingface_config.hidden_act`; mentioned in `Olmo3Config`'s sources |
+| `hidden_size` | 5120 | `pipeline_config.model.huggingface_config.hidden_size`; mentioned in `Olmo3Config`'s sources |
+| `hybrid_layer_pattern` | [1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, ... | `pipeline_config.model.huggingface_config.hybrid_layer_pattern`; **not in `Olmo3Config`'s sources**: check HF's modeling code, and handle it in `from_donor()` if the forward pass reads it |
+| `intermediate_size` | 40960 | `pipeline_config.model.huggingface_config.intermediate_size`; mentioned in `Olmo3Config`'s sources |
+| `is_hybrid_swa` | true | `pipeline_config.model.huggingface_config.is_hybrid_swa`; **not in `Olmo3Config`'s sources**: check HF's modeling code, and handle it in `from_donor()` if the forward pass reads it |
+| `layer_types` | ["sliding_attention", "sliding_attention", "sliding_attention", "sliding_attention", "full_attent... | `pipeline_config.model.huggingface_config.layer_types`; mentioned in `Olmo3Config`'s sources |
+| `max_position_embeddings` | 2097152 | `pipeline_config.model.huggingface_config.max_position_embeddings`; mentioned in `Olmo3Config`'s sources |
+| `model_type` | "ricursive" | HF modeling path only (`transformers.models.<model_type>.modeling_<model_type>`) |
+| `num_attention_heads` | 80 | `pipeline_config.model.huggingface_config.num_attention_heads`; mentioned in `Olmo3Config`'s sources |
+| `num_hidden_layers` | 80 | `pipeline_config.model.huggingface_config.num_hidden_layers`; mentioned in `Olmo3Config`'s sources |
+| `num_key_value_heads` | 8 | `pipeline_config.model.huggingface_config.num_key_value_heads`; mentioned in `Olmo3Config`'s sources |
+| `pad_token_id` | 100277 | `pipeline_config.model.huggingface_config.pad_token_id`; not used by the inference forward pass |
+| `rms_norm_eps` | 1e-06 | `pipeline_config.model.huggingface_config.rms_norm_eps`; mentioned in `Olmo3Config`'s sources |
+| `rope_theta` | 10000.0 | `pipeline_config.model.huggingface_config.rope_theta`; mentioned in `Olmo3Config`'s sources |
+| `sliding_window` | 1024 | `pipeline_config.model.huggingface_config.sliding_window`; mentioned in `Olmo3Config`'s sources |
+| `tie_word_embeddings` | false | `pipeline_config.model.huggingface_config.tie_word_embeddings`; mentioned in `Olmo3Config`'s sources |
+| `transformers_version` | "4.57.6" | `pipeline_config.model.huggingface_config.transformers_version`; not used by the inference forward pass |
+| `use_cache` | true | `pipeline_config.model.huggingface_config.use_cache`; not used by the inference forward pass |
+| `use_gated_attention` | true | `pipeline_config.model.huggingface_config.use_gated_attention`; **not in `Olmo3Config`'s sources**: check HF's modeling code, and handle it in `from_donor()` if the forward pass reads it |
+| `use_valres` | true | `pipeline_config.model.huggingface_config.use_valres`; **not in `Olmo3Config`'s sources**: check HF's modeling code, and handle it in `from_donor()` if the forward pass reads it |
+| `vocab_size` | 100352 | `pipeline_config.model.huggingface_config.vocab_size`; mentioned in `Olmo3Config`'s sources |
+
+## Where the modeling code lives
+
+```python
+import importlib
+mod = importlib.import_module('transformers.models.ricursive.modeling_ricursive')
+print(mod.__file__)
+```
+
+Read in this order: model `__init__`, attention `forward`, MLP `forward`, block class, final LM head.
+
+## Checklist (complete before implementing the module)
+
+- [ ] Confirmed `architectures[0]` not already in MAX (see guard above)
+- [ ] Delta list written (one row per HF vs donor difference)
+- [ ] Every config.json key has a plan in `model_config.py` / module layers
+- [ ] Read attention `forward` and noted Q/K/V layout, RoPE style, mask
+- [ ] Read MLP `forward` and noted gated/non-gated shape and activation
+- [ ] Read block class and noted pre-norm / post-norm / peri-LN pattern
+- [ ] Each delta implemented in `<slug>.py` (not serving donor shim)
+

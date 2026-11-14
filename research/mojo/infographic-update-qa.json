@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": [
+    "balanced HTML",
+    "unique IDs",
+    "implementation after timing",
+    "repository-relative links",
+    "unchanged benchmark data and interactions",
+    "original page moved"
+  ],
+  "scope": "Static checks for the implementation-section update; previous Chromium desktop/mobile checks remain recorded separately."
+}

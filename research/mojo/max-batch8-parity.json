@@ -1,0 +1,50 @@
+[
+  {
+    "index": 1,
+    "match": true,
+    "text": "```python\nclass ListNode:\n    def __init__(self, val=0, next=None):\n        self.val = val\n        self.next = next\n\n",
+    "hf_text": "```python\nclass ListNode:\n    def __init__(self, val=0, next=None):\n        self.val = val\n        self.next = next\n\n"
+  },
+  {
+    "index": 2,
+    "match": true,
+    "text": " wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red",
+    "hf_text": " wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red"
+  },
+  {
+    "index": 3,
+    "match": true,
+    "text": ". A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is",
+    "hf_text": ". A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is"
+  },
+  {
+    "index": 4,
+    "match": true,
+    "text": " A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on",
+    "hf_text": " A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on"
+  },
+  {
+    "index": 1,
+    "match": true,
+    "text": "```python\nclass ListNode:\n    def __init__(self, val=0, next=None):\n        self.val = val\n        self.next = next\n\n",
+    "hf_text": "```python\nclass ListNode:\n    def __init__(self, val=0, next=None):\n        self.val = val\n        self.next = next\n\n"
+  },
+  {
+    "index": 2,
+    "match": true,
+    "text": " wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red",
+    "hf_text": " wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red"
+  },
+  {
+    "index": 3,
+    "match": true,
+    "text": ". A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is",
+    "hf_text": ". A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is"
+  },
+  {
+    "index": 4,
+    "match": true,
+    "text": " A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on",
+    "hf_text": " A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on the wooden table. A red apple is on"
+  }
+]

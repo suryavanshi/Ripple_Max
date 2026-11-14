@@ -1,0 +1,457 @@
+{
+  "engine": "max",
+  "model_revision": "b172323ffd63e62de9ce1ba3830dfffe493c7671",
+  "dtype": "bfloat16",
+  "tensor_parallel_size": 1,
+  "prefix_caching": false,
+  "speculative_decoding": false,
+  "versions": {
+    "torch": "2.12.0",
+    "transformers": "5.23.0"
+  },
+  "rows": [
+    {
+      "input_tokens": 128,
+      "requested_output_tokens": 128,
+      "concurrency": 1,
+      "repeat": 0,
+      "wall_seconds": 3.3854071439999984,
+      "aggregate_output_tokens_per_second": 37.809337121195625,
+      "median_ttft_ms": 38.11405900000864,
+      "median_decode_tokens_per_second": 37.95193799802332,
+      "requests": [
+        {
+          "seconds": 3.3844517349999705,
+          "ttft_seconds": 0.03811405900000864,
+          "output_tokens": 128,
+          "prompt_tokens": 128,
+          "decode_tokens_per_second": 37.95193799802332,
+          "end_to_end_tokens_per_second": 37.82001045436717,
+          "text": " of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes"
+        }
+      ]
+    },
+    {
+      "input_tokens": 128,
+      "requested_output_tokens": 128,
+      "concurrency": 1,
+      "repeat": 1,
+      "wall_seconds": 3.3756382039999835,
+      "aggregate_output_tokens_per_second": 37.918755584744126,
+      "median_ttft_ms": 38.516574000027504,
+      "median_decode_tokens_per_second": 38.06411533313798,
+      "requests": [
+        {
+          "seconds": 3.3749923830000057,
+          "ttft_seconds": 0.038516574000027504,
+          "output_tokens": 128,
+          "prompt_tokens": 128,
+          "decode_tokens_per_second": 38.06411533313798,
+          "end_to_end_tokens_per_second": 37.92601152071986,
+          "text": " of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes"
+        }
+      ]
+    },
+    {
+      "input_tokens": 128,
+      "requested_output_tokens": 128,
+      "concurrency": 1,
+      "repeat": 2,
+      "wall_seconds": 3.3863267369999903,
+      "aggregate_output_tokens_per_second": 37.79906959403379,
+      "median_ttft_ms": 38.52663700001813,
+      "median_decode_tokens_per_second": 37.94191270625274,
+      "requests": [
+        {
+          "seconds": 3.3857485070000166,
+          "ttft_seconds": 0.03852663700001813,
+          "output_tokens": 128,
+          "prompt_tokens": 128,
+          "decode_tokens_per_second": 37.94191270625274,
+          "end_to_end_tokens_per_second": 37.80552505165717,
+          "text": " of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes"
+        }
+      ]
+    },
+    {
+      "input_tokens": 512,
+      "requested_output_tokens": 128,
+      "concurrency": 1,
+      "repeat": 0,
+      "wall_seconds": 3.4867864560000044,
+      "aggregate_output_tokens_per_second": 36.710019846423265,
+      "median_ttft_ms": 76.01114099998085,
+      "median_decode_tokens_per_second": 37.24379916506587,
+      "requests": [
+        {
+          "seconds": 3.4859747550000293,
+          "ttft_seconds": 0.07601114099998085,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 37.24379916506587,
+          "end_to_end_tokens_per_second": 36.71856768796334,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        }
+      ]
+    },
+    {
+      "input_tokens": 512,
+      "requested_output_tokens": 128,
+      "concurrency": 1,
+      "repeat": 1,
+      "wall_seconds": 3.5072589779999817,
+      "aggregate_output_tokens_per_second": 36.495736643032885,
+      "median_ttft_ms": 74.63870199995881,
+      "median_decode_tokens_per_second": 37.00740735690724,
+      "requests": [
+        {
+          "seconds": 3.5063841029999594,
+          "ttft_seconds": 0.07463870199995881,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 37.00740735690724,
+          "end_to_end_tokens_per_second": 36.50484266412426,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        }
+      ]
+    },
+    {
+      "input_tokens": 512,
+      "requested_output_tokens": 128,
+      "concurrency": 1,
+      "repeat": 2,
+      "wall_seconds": 3.528721680999979,
+      "aggregate_output_tokens_per_second": 36.27375904685319,
+      "median_ttft_ms": 74.22588500003258,
+      "median_decode_tokens_per_second": 36.77452409690244,
+      "requests": [
+        {
+          "seconds": 3.527703615000007,
+          "ttft_seconds": 0.07422588500003258,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 36.77452409690244,
+          "end_to_end_tokens_per_second": 36.28422735281284,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        }
+      ]
+    },
+    {
+      "input_tokens": 1152,
+      "requested_output_tokens": 128,
+      "concurrency": 1,
+      "repeat": 0,
+      "wall_seconds": 3.656292494000013,
+      "aggregate_output_tokens_per_second": 35.00814013376895,
+      "median_ttft_ms": 187.96256699999958,
+      "median_decode_tokens_per_second": 36.62690850548763,
+      "requests": [
+        {
+          "seconds": 3.6553586750000022,
+          "ttft_seconds": 0.18796256699999958,
+          "output_tokens": 128,
+          "prompt_tokens": 1152,
+          "decode_tokens_per_second": 36.62690850548763,
+          "end_to_end_tokens_per_second": 35.01708351506707,
+          "text": " processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A"
+        }
+      ]
+    },
+    {
+      "input_tokens": 1152,
+      "requested_output_tokens": 128,
+      "concurrency": 1,
+      "repeat": 1,
+      "wall_seconds": 3.6369408680000106,
+      "aggregate_output_tokens_per_second": 35.19441328458784,
+      "median_ttft_ms": 186.28234700003077,
+      "median_decode_tokens_per_second": 36.81333280590749,
+      "requests": [
+        {
+          "seconds": 3.6361194120000278,
+          "ttft_seconds": 0.18628234700003077,
+          "output_tokens": 128,
+          "prompt_tokens": 1152,
+          "decode_tokens_per_second": 36.81333280590749,
+          "end_to_end_tokens_per_second": 35.20236425062682,
+          "text": " processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A"
+        }
+      ]
+    },
+    {
+      "input_tokens": 1152,
+      "requested_output_tokens": 128,
+      "concurrency": 1,
+      "repeat": 2,
+      "wall_seconds": 3.635204184000031,
+      "aggregate_output_tokens_per_second": 35.21122707862698,
+      "median_ttft_ms": 187.7632239999798,
+      "median_decode_tokens_per_second": 36.84747440439881,
+      "requests": [
+        {
+          "seconds": 3.6344037889999754,
+          "ttft_seconds": 0.1877632239999798,
+          "output_tokens": 128,
+          "prompt_tokens": 1152,
+          "decode_tokens_per_second": 36.84747440439881,
+          "end_to_end_tokens_per_second": 35.218981552740416,
+          "text": " processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A"
+        }
+      ]
+    },
+    {
+      "input_tokens": 512,
+      "requested_output_tokens": 128,
+      "concurrency": 8,
+      "repeat": 0,
+      "wall_seconds": 4.465814953000006,
+      "aggregate_output_tokens_per_second": 229.2974542781058,
+      "median_ttft_ms": 476.6316034999818,
+      "median_decode_tokens_per_second": 31.87661786283993,
+      "requests": [
+        {
+          "seconds": 4.463016460999995,
+          "ttft_seconds": 0.07536912500000881,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 28.944896951490175,
+          "end_to_end_tokens_per_second": 28.68015413309051,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.462392766999983,
+          "ttft_seconds": 0.47894714299997077,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.88194643221258,
+          "end_to_end_tokens_per_second": 28.684162664160326,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.462650339999982,
+          "ttft_seconds": 0.47785262200000034,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.871128470667475,
+          "end_to_end_tokens_per_second": 28.682507086136738,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.461229216999982,
+          "ttft_seconds": 0.4776540020000084,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.880909270091653,
+          "end_to_end_tokens_per_second": 28.691643888693854,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.461058961999981,
+          "ttft_seconds": 0.47671994199998835,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.874797642094276,
+          "end_to_end_tokens_per_second": 28.692738896823514,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.460427283000001,
+          "ttft_seconds": 0.47654326499997524,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.878438083585586,
+          "end_to_end_tokens_per_second": 28.696802319330615,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.459793400000024,
+          "ttft_seconds": 0.4752327639999976,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.873024807947527,
+          "end_to_end_tokens_per_second": 28.700881076688287,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.458189440000012,
+          "ttft_seconds": 0.47480771400000776,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.88245785510737,
+          "end_to_end_tokens_per_second": 28.71120703206359,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        }
+      ]
+    },
+    {
+      "input_tokens": 512,
+      "requested_output_tokens": 128,
+      "concurrency": 8,
+      "repeat": 1,
+      "wall_seconds": 4.4676726149999695,
+      "aggregate_output_tokens_per_second": 229.20211220535168,
+      "median_ttft_ms": 473.1475504999878,
+      "median_decode_tokens_per_second": 31.838880818014253,
+      "requests": [
+        {
+          "seconds": 4.465896036000004,
+          "ttft_seconds": 0.1264471410000283,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 29.266389136724865,
+          "end_to_end_tokens_per_second": 28.661661392961253,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.465083347000018,
+          "ttft_seconds": 0.47641568200003803,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.84020597013079,
+          "end_to_end_tokens_per_second": 28.66687809668774,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.463695072000007,
+          "ttft_seconds": 0.12575695700002143,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 29.276581784523778,
+          "end_to_end_tokens_per_second": 28.675793918568054,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.4627251009999895,
+          "ttft_seconds": 0.474909781000008,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.84701141074923,
+          "end_to_end_tokens_per_second": 28.68202658759292,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.462770736000039,
+          "ttft_seconds": 0.47461316100003614,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.84427836956766,
+          "end_to_end_tokens_per_second": 28.681733293502283,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.462252749000015,
+          "ttft_seconds": 0.4736191549999944,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.840477949902997,
+          "end_to_end_tokens_per_second": 28.68506272502933,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.461675646000003,
+          "ttft_seconds": 0.4726759459999812,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.837555665897717,
+          "end_to_end_tokens_per_second": 28.688773043095367,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.461178958999994,
+          "ttft_seconds": 0.47180472700000564,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.83456667998059,
+          "end_to_end_tokens_per_second": 28.69196711819248,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        }
+      ]
+    },
+    {
+      "input_tokens": 512,
+      "requested_output_tokens": 128,
+      "concurrency": 8,
+      "repeat": 2,
+      "wall_seconds": 4.477401763999978,
+      "aggregate_output_tokens_per_second": 228.7040685589914,
+      "median_ttft_ms": 472.8649649999852,
+      "median_decode_tokens_per_second": 31.764567010526065,
+      "requests": [
+        {
+          "seconds": 4.475473670999975,
+          "ttft_seconds": 0.12806000699998776,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 29.212771044002583,
+          "end_to_end_tokens_per_second": 28.6003246604734,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.473741426999993,
+          "ttft_seconds": 0.12736990499996637,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 29.219775474131506,
+          "end_to_end_tokens_per_second": 28.61139877854639,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.474125643999969,
+          "ttft_seconds": 0.47606973500001004,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.765438725884838,
+          "end_to_end_tokens_per_second": 28.608941765337892,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.472920514000009,
+          "ttft_seconds": 0.47505584700002146,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.766958258569886,
+          "end_to_end_tokens_per_second": 28.616649815118922,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.472123791000001,
+          "ttft_seconds": 0.47383642300002293,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.763599839380202,
+          "end_to_end_tokens_per_second": 28.621747961806356,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.471029915999964,
+          "ttft_seconds": 0.4729603499999939,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.765330218368934,
+          "end_to_end_tokens_per_second": 28.62875051270425,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.471031273999984,
+          "ttft_seconds": 0.4727695799999765,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.7638038026832,
+          "end_to_end_tokens_per_second": 28.62874181720619,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        },
+        {
+          "seconds": 4.4697157300000185,
+          "ttft_seconds": 0.47182496800002127,
+          "output_tokens": 128,
+          "prompt_tokens": 512,
+          "decode_tokens_per_second": 31.766750909538754,
+          "end_to_end_tokens_per_second": 28.637167939089377,
+          "text": " A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a result. A small program processes a sequence of numbers and reports a"
+        }
+      ]
+    }
+  ],
+  "gpu": "NVIDIA B300 SXM6 AC, 610.57.04, 275040 MiB",
+  "startup_seconds": 426.635027041
+}

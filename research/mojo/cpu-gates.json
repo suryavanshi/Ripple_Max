@@ -1,0 +1,354 @@
+{
+  "status": "passed",
+  "synthetic_cases": [
+    {
+      "tokens": 1,
+      "use_valres": true,
+      "gated": true,
+      "clamp": 0.1,
+      "metrics": [
+        {
+          "tap": 0,
+          "max_abs": 0.0,
+          "cosine": 1.0
+        },
+        {
+          "tap": 1,
+          "max_abs": 9.5367431640625e-07,
+          "cosine": 1.0
+        },
+        {
+          "tap": 2,
+          "max_abs": 2.726912498474121e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 3,
+          "max_abs": 2.5033950805664062e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 4,
+          "max_abs": 4.76837158203125e-06,
+          "cosine": 0.9999999403953552
+        },
+        {
+          "tap": 5,
+          "max_abs": 5.9604644775390625e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 6,
+          "max_abs": 1.1324882507324219e-06,
+          "cosine": 0.9999998807907104
+        }
+      ]
+    },
+    {
+      "tokens": 7,
+      "use_valres": true,
+      "gated": true,
+      "clamp": 0.1,
+      "metrics": [
+        {
+          "tap": 0,
+          "max_abs": 0.0,
+          "cosine": 1.0
+        },
+        {
+          "tap": 1,
+          "max_abs": 2.6226043701171875e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 2,
+          "max_abs": 3.814697265625e-06,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 3,
+          "max_abs": 4.76837158203125e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 4,
+          "max_abs": 6.198883056640625e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 5,
+          "max_abs": 6.198883056640625e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 6,
+          "max_abs": 1.3113021850585938e-06,
+          "cosine": 1.0000001192092896
+        }
+      ]
+    },
+    {
+      "tokens": 9,
+      "use_valres": true,
+      "gated": true,
+      "clamp": 0.1,
+      "metrics": [
+        {
+          "tap": 0,
+          "max_abs": 0.0,
+          "cosine": 0.9999999403953552
+        },
+        {
+          "tap": 1,
+          "max_abs": 2.1457672119140625e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 2,
+          "max_abs": 3.0994415283203125e-06,
+          "cosine": 0.9999999403953552
+        },
+        {
+          "tap": 3,
+          "max_abs": 3.0994415283203125e-06,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 4,
+          "max_abs": 4.76837158203125e-06,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 5,
+          "max_abs": 4.887580871582031e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 6,
+          "max_abs": 1.3113021850585938e-06,
+          "cosine": 1.0
+        }
+      ]
+    },
+    {
+      "tokens": 17,
+      "use_valres": true,
+      "gated": true,
+      "clamp": 0.1,
+      "metrics": [
+        {
+          "tap": 0,
+          "max_abs": 0.0,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 1,
+          "max_abs": 1.9073486328125e-06,
+          "cosine": 0.9999999403953552
+        },
+        {
+          "tap": 2,
+          "max_abs": 2.86102294921875e-06,
+          "cosine": 0.9999998807907104
+        },
+        {
+          "tap": 3,
+          "max_abs": 4.649162292480469e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 4,
+          "max_abs": 6.4373016357421875e-06,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 5,
+          "max_abs": 7.033348083496094e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 6,
+          "max_abs": 1.430511474609375e-06,
+          "cosine": 1.0000001192092896
+        }
+      ]
+    },
+    {
+      "tokens": 1,
+      "use_valres": false,
+      "gated": false,
+      "clamp": null,
+      "metrics": [
+        {
+          "tap": 0,
+          "max_abs": 0.0,
+          "cosine": 1.0
+        },
+        {
+          "tap": 1,
+          "max_abs": 1.5497207641601562e-06,
+          "cosine": 0.9999998807907104
+        },
+        {
+          "tap": 2,
+          "max_abs": 3.4570693969726562e-06,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 3,
+          "max_abs": 4.976987838745117e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 4,
+          "max_abs": 4.887580871582031e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 5,
+          "max_abs": 5.7220458984375e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 6,
+          "max_abs": 9.5367431640625e-07,
+          "cosine": 1.0
+        }
+      ]
+    },
+    {
+      "tokens": 7,
+      "use_valres": false,
+      "gated": false,
+      "clamp": null,
+      "metrics": [
+        {
+          "tap": 0,
+          "max_abs": 0.0,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 1,
+          "max_abs": 1.9297003746032715e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 2,
+          "max_abs": 2.7120113372802734e-06,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 3,
+          "max_abs": 4.410743713378906e-06,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 4,
+          "max_abs": 4.291534423828125e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 5,
+          "max_abs": 6.67572021484375e-06,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 6,
+          "max_abs": 1.3113021850585938e-06,
+          "cosine": 1.0
+        }
+      ]
+    },
+    {
+      "tokens": 9,
+      "use_valres": false,
+      "gated": false,
+      "clamp": null,
+      "metrics": [
+        {
+          "tap": 0,
+          "max_abs": 0.0,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 1,
+          "max_abs": 1.6093254089355469e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 2,
+          "max_abs": 2.562999725341797e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 3,
+          "max_abs": 5.245208740234375e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 4,
+          "max_abs": 4.291534423828125e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 5,
+          "max_abs": 5.7220458984375e-06,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 6,
+          "max_abs": 1.4603137969970703e-06,
+          "cosine": 1.0000001192092896
+        }
+      ]
+    },
+    {
+      "tokens": 17,
+      "use_valres": false,
+      "gated": false,
+      "clamp": null,
+      "metrics": [
+        {
+          "tap": 0,
+          "max_abs": 0.0,
+          "cosine": 0.9999999403953552
+        },
+        {
+          "tap": 1,
+          "max_abs": 3.069639205932617e-06,
+          "cosine": 0.9999998807907104
+        },
+        {
+          "tap": 2,
+          "max_abs": 6.407499313354492e-06,
+          "cosine": 1.0
+        },
+        {
+          "tap": 3,
+          "max_abs": 7.063150405883789e-06,
+          "cosine": 0.9999999403953552
+        },
+        {
+          "tap": 4,
+          "max_abs": 6.079673767089844e-06,
+          "cosine": 0.9999998807907104
+        },
+        {
+          "tap": 5,
+          "max_abs": 7.867813110351562e-06,
+          "cosine": 1.0000001192092896
+        },
+        {
+          "tap": 6,
+          "max_abs": 1.7285346984863281e-06,
+          "cosine": 1.0000001192092896
+        }
+      ]
+    }
+  ],
+  "checkpoint_tensors": 1203,
+  "missing": [],
+  "unused": [],
+  "shape_mismatches": [],
+  "scope": "CPU FP32 dense comparator; paged GPU attention and BF16 full model not yet validated"
+}

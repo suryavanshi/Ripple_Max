@@ -1,0 +1,9 @@
+__pycache__/
+.pixi/
+*.npy
+*.safetensors
+
+.DS_Store
+*.log
+.venv/
+.pytest_cache/
